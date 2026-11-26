@@ -1,0 +1,12 @@
+﻿appeasement_stance = {
+	modifier = {
+		agressive_expansion_monthly_decay = 0.03
+		improve_relation_cost_modifier = -0.25
+	}
+	ai_will_do = {
+		modifier = {
+			add = has_aggressive_expansion
+			war = no
+		}
+	}
+}
